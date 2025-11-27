@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Arial, Helvetica, sans-serif";
+    
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(test4.jpg);
+    background-size: cover;
+
+}
+
+.container{
+    position: relative;
+    width:100%;
+    max-width: 500px;
+    background-color:azure;
+    padding:15px;
+    border-radius: 10px;
+    box-shadow: 3px 5px 10px rgba(183, 172, 172, 0.5);
+}
+
+.heading{
+    text-align: center;
+    font-size:40px;
+    color:rgb(1, 32, 32);
+    margin-bottom:30px;    
+}
+
+label{
+    display:block;
+    font-size:20px;
+    margin-bottom: 15px;
+    font-weight: 500;
+    color:rgb(16, 1, 3);
+    text-transform: capitalize;
+    text-decoration: wavy underline;
+}
+
+select{
+    width:100%;
+    padding:10px;
+    text-transform: capitalize;
+    border-radius:5px;
+    margin-bottom: 20px;
+    background-color: transparent;
+    color:black;
+    font-size:16px;
+    border: 2px solid black;
+}
+
+.btn{
+    width:100%;
+    height:60px;
+    background-color: darkturquoise;
+    border:none;
+    border-radius: 10px;
+    color:white;
+    margin-top:10px;
+    font-size:18px;
+    font-weight: 500;
+    cursor: pointer;
+    transform: all 0.3s linear;
+}
+
+.btn:hover{
+    background-color: deepskyblue;
+}
+.btn:disabled{
+    background-color: grey;
+    cursor: not-allowed;
+}
+
+.hide{
+    display:none;
+}
+
+.timer{
+    width:100%;
+    height:100px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1px;
+}
+
+.timer .progress{
+    position: relative;
+    width:100%;
+    height:40px;
+    background-color: transparent;
+    border-radius: 30px;
+    overflow: hidden;
+    margin-bottom: 1px;
+    border: 2px solid black;
+}
+
+.timer .progress .progress-bar{
+ width:100%;
+ height:100%;
+ border-radius: 30px;
+ overflow:hidden;
+ background: linear-gradient(to right, rgb(246, 157, 157),rgb(165, 165, 234));
+ transition: 1s linear;
+}
+
+.timer .progress .progress-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    color:rgb(38, 1, 1);
+    font-size:18px;
+    font-weight: 500;  
+}
+
+.question-wrapper .number{
+    color:rgb(72, 44, 44);
+    font-size:25px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.question-wrapper .number .total{
+    color:rgb(36, 68, 231);
+    font-size:18px;
+}
+
+.question-wrapper .question{
+    color:rgb(20, 1, 1);
+    font-size:20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.answer-wrapper .answer{
+    width:100%;
+    height:60px;
+    padding:20px;
+    border-radius:10px;
+    color:rgb(34, 1, 1);
+    border: 3px solid black;
+    display:flex;
+    align-items: center;
+    justify-content:space-between;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition : 0.3s linear;
+}
+
+.answer .checkbox{
+width:30px;
+height:30px;
+font-size:12px;
+border-radius:50%;
+border: 2px solid rgb(28, 1, 1);
+display:flex;
+align-items: center;
+transition: all 0.3s;
+}
+
+.answer .checkbox .icon{
+    opacity: 0;
+}
+
+.answer:hover:not(.checked) .checkbox, .answer.selected .checkbox{
+    background-color: blue;
+    border-color: blue;
+}
+
+.answer.selected .checkbox .icon{
+    opacity: 1;
+    color:white;
+    height:20px;
+    width:20px;
+
+}
+
+.answer.correct{
+    border-color: rgb(20, 235, 20);
+}
+
+.answer.wrong{
+    border-color: red;
+}
+
+.question-wrapper,
+.answer-wrapper{
+    margin-bottom:15px;
+}
+
+.btn.next{
+    /*show next button only after answer selected*/
+    display: none;
+}
+
+.end-screen .score{
+    color:black;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom:50px;
+    text-align:center;
+}
+
+.end-screen .score-text{
+    color:black;
+    font-size: 20px;
+    margin-bottom: 120px;
+
+}
+
+@media(max-width:468){
+    .container{
+        min-height:100vh;
+        max-width: 100%;
+        border-radius:0;
+    }
+}
